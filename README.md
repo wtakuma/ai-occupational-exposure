@@ -100,6 +100,8 @@ OEWS-matched, top-employment sample — see `data/README.md`.)*
   estimate) — the more reassuring of the two econometric results.
 
 See `/figures` for the six exhibits and `/tables` for the underlying numbers.
+A general-reader write-up of these findings is in
+[`manuscript/Which_Jobs_Is_AI_Actually_Coming_For.docx`](manuscript/Which_Jobs_Is_AI_Actually_Coming_For.docx).
 
 ## Reproducing this
 
