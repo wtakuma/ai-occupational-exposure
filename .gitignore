@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# private planning doc, not for the public repo
+AI exposure.docx
